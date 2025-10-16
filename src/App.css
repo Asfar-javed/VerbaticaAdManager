@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Hide scrollbars for carousel */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smooth carousel transitions */
+.carousel-container {
+  scroll-behavior: smooth;
+}
+
+/* Mobile-like touch scrolling */
+.mobile-scroll {
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+}
+
+
+
+
